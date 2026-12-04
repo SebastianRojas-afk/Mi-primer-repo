@@ -7,3 +7,8 @@ Aprender a utilizar GitHub y gestionar cambios en un proyecto.
 
 ## Autor
 Sebastián Rojas Peña
+
+## Herramientas utilizadas
+- GitHub
+- Git
+- Control de versiones
