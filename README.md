@@ -12,3 +12,6 @@ Sebastián Rojas Peña
 - GitHub
 - Git
 - Control de versiones
+
+## Lo que aprendí
+Aprendí a crear un repositorio, editar archivos y guardar cambios mediante commits en GitHub.
