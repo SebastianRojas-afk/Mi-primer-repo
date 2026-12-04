@@ -1,2 +1,3 @@
 Mi nombre es Sebastián peña.
 Quiero aprender programación y tecnología. 
+Estoy estudiando análisis y desarrollo de software en el SENA .
