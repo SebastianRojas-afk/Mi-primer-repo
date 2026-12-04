@@ -1,0 +1,9 @@
+# Mi primer repositorio
+
+Este repositorio fue creado como actividad de aprendizaje del programa Análisis y Desarrollo de Software.
+
+## Objetivo
+Aprender a utilizar GitHub y gestionar cambios en un proyecto.
+
+## Autor
+Sebastián Rojas Peña
